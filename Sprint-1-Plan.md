@@ -16,4 +16,4 @@
 
 * Determine which tech stack to use
 
-Gather functional and non-functional requirements
+* Gather functional and non-functional requirements
