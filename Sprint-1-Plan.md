@@ -10,10 +10,10 @@
 
 ### General
 
-Determine roles and functions of each team member
+* Determine roles and functions of each team member
 
-Integration of Github and MS teams for notifications
+* Integration of Github and MS teams for notifications
 
-Determine which tech stack to use
+* Determine which tech stack to use
 
 Gather functional and non-functional requirements
