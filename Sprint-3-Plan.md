@@ -1,4 +1,4 @@
-### Back
+### Backend
 
 * Work on setting up favoring of teams with similar functionality as favoriting players. 
 
@@ -10,7 +10,7 @@
 
 * Implementation of player search.
 
-### Front
+### Frontend
 
 * Design and user page which will list and display the favorite players and teams of the user. 
 
