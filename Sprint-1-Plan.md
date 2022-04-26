@@ -1,12 +1,12 @@
 ### Backend
 
-Discuss API setup and integration
+* Discuss API setup and integration
 
 ### Frontend
 
-Mockups for look and feel of the application to be made
+* Mockups for look and feel of the application to be made
 
-Design and implement concept of the landing page
+* Design and implement concept of the landing page
 
 ### General
 
